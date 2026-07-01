@@ -1,0 +1,39 @@
+{
+  "fire_gas_keywords": [
+    "F&G",
+    "FIRE",
+    "GAS",
+    "FLAME",
+    "SMOKE",
+    "HEAT",
+    "H2S",
+    "LEL",
+    "MCP",
+    "手报",
+    "声光",
+    "火焰",
+    "可燃",
+    "有毒",
+    "硫化氢",
+    "探测器",
+    "报警"
+  ],
+  "fire_gas_tag_regex": [
+    "\\b(?:GD|GT|FD|FDT|SD|HD|MCP|PB|HS|BE|HN)[-_ ]?\\d+[A-Z0-9-]*\\b",
+    "(?:可燃|有毒|火焰|烟|感温|手报|声光|报警|探测器)[A-Z0-9\\u4e00-\\u9fff-]*"
+  ],
+  "io_row_regex": [
+    "\\b(?P<io_type>AI|AO|DI|DO)\\b[^\\n\\r]{0,120}?(?P<tag>[A-Z]{1,5}[-_ ]?\\d{2,}[A-Z0-9-]*)",
+    "(?P<tag>[A-Z]{1,5}[-_ ]?\\d{2,}[A-Z0-9-]*)[^\\n\\r]{0,120}?\\b(?P<io_type>AI|AO|DI|DO)\\b"
+  ],
+  "instrument_tag_regex": [
+    "\\b(?P<tag>[A-Z]{1,5}[-_ ]?\\d{2,}[A-Z0-9-]*)\\b"
+  ],
+  "io_signal_keywords": {
+    "AI": ["AI", "ANALOG INPUT", "模拟量输入", "模拟输入", "4-20MA", "4~20MA"],
+    "AO": ["AO", "ANALOG OUTPUT", "模拟量输出", "模拟输出"],
+    "DI": ["DI", "DIGITAL INPUT", "开关量输入", "数字量输入", "状态", "报警输入"],
+    "DO": ["DO", "DIGITAL OUTPUT", "开关量输出", "数字量输出", "继电器输出", "控制输出"]
+  },
+  "summary_only_unique_tags": true
+}
